@@ -1,0 +1,43 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Environment / secrets ────────────────────────────────
+# CRITICAL: never commit API keys or database credentials
+.env
+.env.*
+
+# ── Local database & cache ───────────────────────────────
+# These are generated locally by seed_db.py / seed_static.py
+world_cup.db
+world_cup_cache.json
+
+# ── IDE / editors ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS junk ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────
+*.log
+
+# ── Frontend (Next.js) is covered by frontend/.gitignore ─
+# but duplicate the most critical entries as a safety net:
+frontend/node_modules/
+frontend/.next/
+frontend/.env*.local
